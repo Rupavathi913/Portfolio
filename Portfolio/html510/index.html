@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MULLAPATI RUPAVATHI| Software engineer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- HEADER / HERO -->
+<header class="header">
+    <div class="header-content">
+        <h1>Mullapati Rupavathi</h1>
+        <p class="role">Software Engineer| Software Engineer</p>
+        <p class="location">Kadapa, Andhra pradesh, India</p>
+        <p class="contact">📧 rupavathimullapati@gmail.com| 📞 +91 7989853694</p>
+    </div>
+</header>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+    <div class="nav-container">
+
+        <div class="nav-logo">Mullapati Rupavathi</div>
+
+        <!-- Hamburger -->
+        <div class="hamburger" id="hamburger">☰</div>
+
+        <!-- Menu -->
+        <div class="nav-menu" id="navMenu">
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#experience">Experience</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </div>
+
+    </div>
+</nav>
+
+<!-- MAIN -->
+<main class="container">
+
+    <!-- ABOUT -->
+    <section id="about" class="card">
+        <h2>Professional Summary</h2>
+        <p>
+            B.Tech 3rd-year Computer Science student with strong skills in Java, Python, and Full-Stack Web Development.
+Passionate about building scalable and efficient applications using modern technologies like PHP, Flutter, and MySQL.
+Quick learner, problem solver, and eager to contribute to real-world software projects and hackathons
+        </p>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="card">
+        <h2>Core Skills</h2>
+
+        <div class="grid">
+            <div>Java</div>
+            <div>Python</div>
+            <div>Flutter</div>
+            <div>Full Stack</div>
+            <div>Figma</div>
+            <div>Git</div>
+        </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="card">
+        <h2>Experience</h2>
+
+        <article>
+            <h3>Certified in infosys spring board courses</h3>
+            <span>2025 – 2025</span>
+        </article>
+
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="card">
+        <h2>Key Projects</h2>
+        <ul>
+            <li><strong>Count down Timer</strong> – — java</li>
+            <li><strong>Quiz app with leader board </strong> – python</li>
+            <li><strong>Coding - language of future</strong>- Java script </li>
+        </ul>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="card">
+        <h2>Contact</h2>
+
+        <form>
+            <input type="text" placeholder="Your Name">
+            <input type="email" placeholder="Your Email">
+            <textarea placeholder="Message"></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <p>© 2026 Mullapati Rupavathi| Professional Resume Website</p>
+</footer>
+
+<!-- JAVASCRIPT (Hamburger Toggle) -->
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+    const hamburger = document.getElementById("hamburger");
+    const navMenu = document.getElementById("navMenu");
+
+    hamburger.addEventListener("click", () => {
+        navMenu.classList.toggle("show");
+    });
+});
+</script>
+
+</body>
+</html>
